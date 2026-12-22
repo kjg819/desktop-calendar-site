@@ -10,3 +10,16 @@ a { color: var(--link); }
 .sub { color: var(--sub); }
 code { font-size: .92em; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+ol { margin: .5rem 0; padding-left: 1.25rem; }
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin: 1.5rem 0 0; }
+.button { display: inline-block; padding: .7rem 1.4rem; border-radius: 12px; background: #006fe6; color: #fff; font-weight: 600; text-decoration: none; }
+.button:hover { background: #0060c8; }
+.button:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+figure { margin: 0; }
+img { display: block; width: 100%; height: auto; }
+figcaption { margin-top: .6rem; color: var(--sub); font-size: .9rem; text-align: center; }
+.wide { margin: 2.25rem 0 0; }
+.pair { display: grid; grid-template-columns: 1fr 15rem; gap: 2.5rem; align-items: start; }
+.pair figure { margin-top: 2.25rem; }
+@media (min-width: 64rem) { .wide { margin-inline: -8rem; } }
+@media (max-width: 40rem) { .pair { display: block; } .pair figure { max-width: 17rem; margin-inline: auto; } }
