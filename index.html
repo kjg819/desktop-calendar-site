@@ -10,41 +10,100 @@
 <meta property="og:title" content="Desktop Calendar">
 <meta property="og:description" content="Google 캘린더를 Windows 바탕화면에 띄워 두고 쓰는 앱">
 <meta property="og:image" content="https://kjg819.github.io/desktop-calendar-site/month.png">
+<link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<h1>Desktop Calendar</h1>
-<p>Google 캘린더를 Windows 바탕화면에 띄워 두고 쓰는 앱입니다. 브라우저를 열지 않아도 일정을 보고 고칠 수 있습니다.</p>
-<p class="get"><a class="button" href="https://desktop-calendar-updates.desk-calendar-updates.workers.dev/DesktopCalendarSetup.exe">다운로드</a></p>
+<header class="bar">
+<a class="brand" href="#top"><img src="icon.svg" width="28" height="28" alt="">Desktop Calendar</a>
+<a class="link" href="#install">설치 방법</a>
+<a class="button small" href="https://desktop-calendar-updates.desk-calendar-updates.workers.dev/DesktopCalendarSetup.exe">다운로드</a>
+</header>
+
+<main class="home" id="top">
+<section class="hero">
+<h1>Desktop <b>Calendar</b></h1>
+<p class="lead">Google 캘린더를 Windows 바탕화면에 띄워 두고 쓰는 앱입니다. 브라우저를 열지 않아도 일정을 보고 고칠 수 있습니다.</p>
+<p><a class="button" href="https://desktop-calendar-updates.desk-calendar-updates.workers.dev/DesktopCalendarSetup.exe">다운로드</a></p>
 <p class="sub">Windows 10과 11(64비트)에서 쓸 수 있고 무료입니다. 파일 크기는 8MB 정도입니다.</p>
+</section>
 
-<figure>
-<picture><source srcset="month-dark.png" media="(prefers-color-scheme: dark)"><img src="month.png" width="1040" height="700" alt="월간 캘린더 화면. 날짜 칸마다 일정의 시간과 제목이 보인다."></picture>
-<figcaption>월간 화면. 일정은 사진용으로 지어낸 것입니다.</figcaption>
-</figure>
-
-<div class="pair">
-<div>
+<section class="scene">
+<div class="desk">
+<div class="win">
+<picture class="month"><source srcset="month-dark.webp" media="(prefers-color-scheme: dark)"><img src="month.webp" width="1040" height="700" alt="월간 화면. 날짜 칸마다 일정의 시간과 제목이 보인다."></picture>
+<picture class="mini"><source srcset="widget-dark.webp" media="(prefers-color-scheme: dark)"><img src="widget.webp" width="360" height="700" alt="작은 위젯. 위에는 한 달 달력, 아래에는 고른 날의 일정과 다가오는 일정이 있다."></picture>
+</div>
+<div class="about">
 <h2>작게 두고 쓰기</h2>
 <p>한 달 화면이 크면 작은 위젯으로 바꿔 둘 수 있습니다. 위에는 달력이, 아래에는 고른 날의 일정과 다가오는 일정이 나옵니다.</p>
-<p>일정은 앱에서 바로 만들고, 고치고, 다른 날로 옮기고, 지울 수 있습니다. 새 일정에 ‘내일 오후 1시 점심’이라고 적으면 날짜와 시간이 채워집니다. 시작하기 전에 알림도 띄워 줍니다.</p>
+</div>
+<div class="task" aria-hidden="true"><img src="icon.svg" width="20" height="20" alt=""><span>오전 11:30<br>2026-12-24</span></div>
+</div>
+</section>
 
+<section class="look">
+<div class="head">
+<h2>바탕화면이 비치는 배경</h2>
+<p>‘유리’&NoBreak;는 뒤가 흐리게 비치고, ‘없음’&NoBreak;은 글자와 일정만 남깁니다.</p>
+<fieldset class="seg">
+<legend>배경</legend>
+<label><input type="radio" name="bg" id="bg-solid"><span>기본</span></label>
+<label><input type="radio" name="bg" id="bg-glass" checked><span>유리</span></label>
+<label><input type="radio" name="bg" id="bg-none"><span>없음</span></label>
+</fieldset>
+</div>
+<div class="desk">
+<div class="panes">
+<picture class="p-solid"><source srcset="month-dark.webp" media="(prefers-color-scheme: dark)"><img src="month.webp" width="1040" height="700" loading="lazy" alt="배경이 ‘기본’&NoBreak;인 월간 화면"></picture>
+<picture class="p-glass"><source srcset="glass-dark.webp" media="(prefers-color-scheme: dark)"><img src="glass.webp" width="1040" height="700" loading="lazy" alt="배경이 ‘유리’&NoBreak;인 월간 화면. 바탕화면이 흐리게 비친다."></picture>
+<picture class="p-none"><source srcset="none-dark.webp" media="(prefers-color-scheme: dark)"><img src="none.webp" width="1040" height="700" loading="lazy" alt="배경이 ‘없음’&NoBreak;인 월간 화면. 글자와 일정이 바탕화면에 바로 놓인다."></picture>
+</div>
+</div>
+</section>
+
+<section class="entry">
+<div>
+<h2>날짜에 바로 적기</h2>
+<p>날짜를 두 번 클릭하고 ‘오후 1시 민지와 점심’&NoBreak;처럼 적으면 시간이 채워집니다. 다른 날로 옮길 때는 일정을 끌어다 놓습니다.</p>
+<p>적은 일정은 Google 캘린더에도 저장됩니다.</p>
+</div>
+<div class="crop"><picture><source srcset="entry-dark.webp" media="(prefers-color-scheme: dark)"><img src="entry.webp" width="1040" height="700" loading="lazy" alt="12월 16일 칸 아래에 열린 입력창. ‘오후 1시 민지와 점심’&NoBreak;이라고 적혀 있고 그 아래에 오후 1시부터 2시까지라고 나온다."></picture></div>
+</section>
+
+<section class="more">
+<div><h3>알림</h3><p>일정이 시작되기 전에 Windows 알림으로 알려 줍니다.</p></div>
+<div><h3>검색</h3><p>Ctrl+K를 누르면 지난 일정까지 모두 찾습니다.</p></div>
+<div><h3>고정</h3><p>핀을 누르면 다른 창 뒤에서 바탕화면에 붙어 있습니다.</p></div>
+</section>
+
+<section class="install" id="install">
 <h2>설치</h2>
-<p>받은 파일을 열면 설치되고 달력이 바로 켜집니다. 받은 파일은 지워도 됩니다. 제거는 Windows 설정의 ‘앱’에서 합니다.</p>
-<p>Edge에서 받을 때 ‘일반적으로 다운로드되지 않습니다’라며 멈추면, 그 항목의 ‘…’에서 ‘유지’를 누르고 ‘삭제’ 옆 화살표를 눌러 ‘그래도 계속’을 고르세요.</p>
-<p>코드 서명을 하지 않은 앱이라 처음 열 때 ‘Windows의 PC 보호’ 창이 뜰 수 있습니다. ‘추가 정보’를 누르면 ‘실행’ 버튼이 나옵니다.</p>
-<p>앱이 열리면 설정에서 ‘Google 연결’을 눌러 로그인하세요. 새 버전이 나오면 앱이 알아서 받아 둡니다.</p>
-</div>
-<picture><source srcset="widget-dark.png" media="(prefers-color-scheme: dark)"><img src="widget.png" width="360" height="700" loading="lazy" alt="작은 위젯 화면. 위에는 한 달 달력, 아래에는 날짜별 일정 목록이 있다."></picture>
-</div>
+<ol>
+<li>
+<h3>내려받기</h3>
+<p>Edge가 ‘일반적으로 다운로드되지 않습니다’&NoBreak;라며 멈추면 그 항목의 <b>…</b>에서 <b>유지</b>를 누르고, <b>삭제</b> 옆 화살표를 눌러 <b>그래도 계속</b>을 고르세요.</p>
+</li>
+<li>
+<h3>파일 열기</h3>
+<p>설치되고 달력이 바로 켜집니다. ‘Windows의 PC 보호’ 창이 뜨면 <b>추가 정보</b>를 누르고 <b>실행</b>을 누르세요.</p>
+</li>
+<li>
+<h3>Google 연결</h3>
+<p>달력의 설정에서 <b>Google 연결</b>을 눌러 로그인하면 일정이 나옵니다.</p>
+</li>
+</ol>
+<p class="sub">경고가 나오는 것은 코드 서명을 하지 않은 앱이기 때문입니다. 받은 파일은 설치한 뒤 지워도 됩니다. 새 버전이 나오면 앱이 알아서 받아 두고, 제거는 Windows 설정의 ‘앱’&NoBreak;에서 합니다.</p>
+</section>
 
+<section class="scope">
 <h2>Google 캘린더 권한을 쓰는 곳</h2>
 <p>로그인할 때 캘린더를 읽고 쓰는 권한을 요청합니다. 캘린더 목록과 일정을 화면에 보여 주고, 앱에서 만들거나 고치거나 지운 일정을 Google 캘린더에 반영하는 데에만 씁니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p>
-
-<footer>
-<p>개인이 만든 앱이며 Google이 만들거나 보증하는 앱이 아닙니다. 문제가 있으면 <a href="https://github.com/kjg819/desktop-calendar-site/issues">여기</a>에 남겨 주세요.</p>
-</footer>
+</section>
 </main>
+
+<footer class="foot">
+<p>개인이 만든 앱이며 Google이 만들거나 보증하는 앱이 아닙니다. 사진 속 일정은 지어낸 것입니다. 문제가 있으면 <a href="https://github.com/kjg819/desktop-calendar-site/issues">여기</a>에 남겨 주세요.</p>
+</footer>
 </body>
 </html>
