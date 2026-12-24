@@ -2,7 +2,7 @@
   color-scheme: light dark;
   --bg: #fff; --bg-2: #f5f5f7; --text: #1d1d1f; --sub: #57575c; --line: #d9d9de; --link: #0058c7;
   --accent: #0071ec; --win: #fff; --rim: rgba(0, 0, 0, .16); --bar: rgba(255, 255, 255, .72); --task: rgba(255, 255, 255, .62);
-  --desk: url(desk.svg); --desk-base: #d6e4f1;
+  --desk: url(desk.svg?v=6f038c3d); --desk-base: #d6e4f1;
   --sun: #d70015; --blue-soft: #dcebff; --orange-soft: #ffebd1; --green-soft: #d9f4e0;
   --ease: cubic-bezier(.32, .72, 0, 1);
 }
@@ -10,7 +10,7 @@
   :root {
     --bg: #000; --bg-2: #1c1c1e; --text: #f5f5f7; --sub: #b4b4ba; --line: #3d3d41; --link: #6cb0ff;
     --win: #1c1c1e; --rim: rgba(255, 255, 255, .2); --bar: rgba(22, 22, 24, .72); --task: rgba(28, 28, 32, .62);
-    --desk: url(desk-dark.svg); --desk-base: #18213f;
+    --desk: url(desk-dark.svg?v=aa20a40f); --desk-base: #18213f;
     --blue-soft: #15305a; --orange-soft: #4d3210; --green-soft: #143d22;
   }
 }
