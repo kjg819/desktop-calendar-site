@@ -156,7 +156,18 @@ h1 { font-size: 1.9rem; }
 .crop { position: relative; overflow: hidden; aspect-ratio: 5 / 3.4; border-radius: 28px; background: var(--win); box-shadow: inset 0 0 0 1px var(--line); }
 .crop img { position: absolute; left: -67.8%; width: 235.6%; max-width: none; margin-top: -76.8%; }
 .crop::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--line); }
-@media (min-width: 900px) { .entry { grid-template-columns: 5fr 7fr; gap: 5rem; } }
+/* The left part of the window: the sidebar and two whole days, or three where there is room. */
+.side .crop { aspect-ratio: 464 / 646; }
+.side .crop img { left: -.5%; width: 224.1%; margin-top: -.5%; }
+@media (min-width: 600px) {
+  .side .crop { max-width: 34rem; aspect-ratio: 587 / 646; }
+  .side .crop img { width: 177.2%; }
+}
+@media (min-width: 900px) {
+  .entry { grid-template-columns: 5fr 7fr; gap: 5rem; }
+  .side { grid-template-columns: 34rem 1fr; }
+  .side .crop { order: -1; }
+}
 
 .more { display: grid; gap: 1.75rem; margin-top: clamp(3rem, 8vh, 5rem); }
 .more p { margin: .25rem 0 0; color: var(--sub); }
