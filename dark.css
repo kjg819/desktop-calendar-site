@@ -1,0 +1,11 @@
+/* On top of style.css while the page is dark: by the setting of the device, or by the button (theme.js). */
+:root {
+  color-scheme: dark;
+  --bg: #000; --bg-2: #1c1c1e; --text: #f5f5f7; --sub: #b4b4ba; --line: #3d3d41; --link: #6cb0ff;
+  --win: #1c1c1e; --rim: rgba(255, 255, 255, .2); --bar: rgba(22, 22, 24, .72); --hover: rgba(255, 255, 255, .12); --task: rgba(28, 28, 32, .62);
+  --desk: url(desk-dark.svg?v=aa20a40f); --desk-base: #18213f;
+  --blue-soft: #15305a; --orange-soft: #4d3210; --green-soft: #143d22;
+}
+.seg input:checked + span { background: #636366; }
+.theme .moon { display: none; }
+.theme .sun { display: block; }
