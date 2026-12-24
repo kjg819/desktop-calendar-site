@@ -130,6 +130,13 @@ h1 { font-size: 1.9rem; }
 .seg input:checked + span { background: var(--bg); font-weight: 600; box-shadow: 0 1px 4px rgba(0, 0, 0, .16); }
 .seg input:focus-visible + span { outline: 3px solid var(--link); outline-offset: 2px; }
 .look .desk { padding: 1.5rem 0 1.5rem 1.25rem; }
+/* The same window twice, one over the other: the left part of the light one, the right part of the dark one. They meet
+   on the line behind a day, so that no event is cut: Monday where only the left of the window has room, else Tuesday. */
+.halves { display: grid; grid-template-columns: minmax(0, 1fr); --cut: calc(1.25rem + 0.3397 * 26rem * 1.4857); }
+.halves .desk { grid-area: 1 / 1; }
+.halves picture { box-shadow: 0 24px 60px rgba(8, 20, 50, .28); }
+.day { background: #d6e4f1 url(desk.svg?v=6f038c3d) center / cover; clip-path: inset(0 calc(100% - var(--cut) - 1px) 0 0); }
+.night { background: #18213f url(desk-dark.svg?v=aa20a40f) center / cover; clip-path: inset(0 0 0 var(--cut)); }
 .panes { display: grid; }
 .look picture { display: block; width: max-content; border-radius: 13px; }
 .look img { width: auto; height: 26rem; }
@@ -139,12 +146,15 @@ h1 { font-size: 1.9rem; }
 .look:has(#bg-solid:checked) .p-solid, .look:has(#bg-glass:checked) .p-glass, .look:has(#bg-none:checked) .p-none { opacity: 1; }
 @media (min-width: 700px) and (max-width: 899px) {
   .look .desk { padding-right: 1.25rem; }
+  .halves { --cut: calc(1.25rem + 0.4695 * (100% - 2.5rem)); }
   .look picture { width: 100%; }
   .look img { width: 100%; height: auto; }
 }
 @media (min-width: 900px) {
+  .look { --win-w: max(47rem, (100vh - 17rem) * 1.4857); }
   .look .desk { padding: 3.5rem 3rem; }
-  .look picture { width: min(1040px, 100%, max(47rem, (100vh - 17rem) * 1.4857)); margin: 0 auto; border-radius: 22px; }
+  .look picture { width: min(1040px, 100%, var(--win-w)); margin: 0 auto; border-radius: 22px; }
+  .halves { --cut: calc(50% - 0.0305 * min(1040px, 100% - 6rem, var(--win-w))); }
   .look img { width: 100%; height: auto; }
 }
 
